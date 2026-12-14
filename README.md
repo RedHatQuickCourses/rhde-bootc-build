@@ -4,9 +4,9 @@ This is the first in a series of quick courses about using image mode for RHEL w
 
 * Building Red Hat Device Edge System Images with Image Mode for RHEL (this course)
 
-* Provisioning Red Hat Device Edge Systems with Image Mode for RHEL (not created yet)
+* [Provisioning Red Hat Device Edge Systems with Image Mode for RHEL](https://redhatquickcourses.github.io/rhde-bootc-provision/)
 
-* Updating and Repurposing Red Hat Device Edge Systems with Image Mode for RHEL (not created yet)
+* [Updating and Repurposing Red Hat Device Edge Systems with Image Mode for RHEL](https://redhatquickcourses.github.io/rhde-bootc-update/)
 
 Design docs for the course series and individual courses are available only to Red Hat employees:
 
